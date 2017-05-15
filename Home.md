@@ -1,4 +1,5 @@
 Welcome to the STK526-series2-hidio-2_0_2-doc-Generic-git wiki!
+
 1.修改demo的板引脚定义与自己的板引脚对应 /lib_board/stk_526/stk_526.h
 
 2.修改按钮发送的数据
